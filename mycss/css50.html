@@ -1,0 +1,32 @@
+<!--Animation2-->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shake Animation</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<style>
+ box{
+ background-color:red;
+ margin: 50px;
+ width: 120px;
+ height: 110px;
+ position: relative;
+ left:0;
+ animation:Shakeit 10s linear 0s infinite alternate;
+}
+ @keyframes Shakeit{
+ 12.5%{left:-50px;background-color:pink;}
+ 25%{left:50px;background-color:yellow;}
+ 37.5%{left:-25px;background-color:skyblue;}
+ 50%{left:25px;background-color:green;}
+ 62.5%{left:-10px;background-color:blue;}
+ 75%{left:10px;background-color:blue;}
+}
+ </style>
+</head>
+<body>
+<p><strong>Note:</strong>Click the "show output"button to repeat the animation</p>
+<div class="box"></div>
+</body>
+</html>

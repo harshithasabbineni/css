@@ -1,0 +1,41 @@
+<!--table color applied-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS rotate example</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<style>
+table,th,td
+{
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th,td
+{
+  padding: 10px;
+}
+table #alter tr:nth-child(even){
+    background-color:red;
+}
+table #alter tr:nth-child(add)
+{
+  background-color: blue;
+}
+table #alter th
+{
+  color:white;
+  background-color: green;
+}
+</style>
+</head>
+<body>
+<table id="alter">
+<caption>Employee Details</caption>
+<tr><th>ENO</td><td>ENAME</td><td>ESAL</td><td>EGRADE</th></tr>
+<tr><td>101</td><td>RAGHU</td><td>5000</td><td>A</td></tr>
+<tr><td>102</td><td>RAMU</td><td>2000</td><td>B</td></tr>
+<tr><td>103</td><td>SURESH</td><td>4500</td><td>A</td></tr>
+</table>
+</body>
+</html>
